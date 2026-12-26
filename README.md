@@ -3,4 +3,4 @@
 ECE Major Spz. Embedded Systems @ DAVV'30 <br>
 AI/ML, OSS, Embedded & Databases
 
-[portfolio](hrshtmk.github.io); [email](mailto:harshit007k@gmail.com); [linkedin](https://www.linkedin.com/in/harshitmk/)
+[portfolio](https://hrshtmk.github.io); [email](mailto:harshit007k@gmail.com); [linkedin](https://www.linkedin.com/in/harshitmk/)
